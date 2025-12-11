@@ -132,7 +132,7 @@ int main() {
             vector<string> sentences = splitIntoSentences(text);
             for (const auto& sentence : sentences) {
                 int occurrences = countWordOccurrences(sentence, word);
-                cout << sentence << ". (The word \"" << word << "\" occurs " << occurrences << " time(s))\n";
+                cout << sentence << ". (The word \"" << word << "\" appears " << occurrences << " time(s))\n";
             }
         }
         else if (choice == 3) {

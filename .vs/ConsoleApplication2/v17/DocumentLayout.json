@@ -7,6 +7,9 @@
       "RelativeMoniker": "D:0:0:{09BAA489-F089-464F-B161-2E2CB7EDDB3D}|ConsoleApplication2.vcxproj|solutionrelative:ConsoleApplication2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ppigu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\ConsoleApplication2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{09BAA489-F089-464F-B161-2E2CB7EDDB3D}|ConsoleApplication2.vcxproj|C:\\Users\\ppigu\\source\\repos\\ConsoleApplication2\\sign_manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{09BAA489-F089-464F-B161-2E2CB7EDDB3D}|ConsoleApplication2.vcxproj|solutionrelative:sign_manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -21,9 +24,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{09BAA489-F089-464F-B161-2E2CB7EDDB3D}|ConsoleApplication2.vcxproj|C:\\Users\\ppigu\\source\\repos\\ConsoleApplication2\\SIGN.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{09BAA489-F089-464F-B161-2E2CB7EDDB3D}|ConsoleApplication2.vcxproj|solutionrelative:SIGN.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ppigu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\ConsoleApplication2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -37,7 +37,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "sign_manager.cpp",
               "DocumentMoniker": "C:\\Users\\ppigu\\source\\repos\\ConsoleApplication2\\sign_manager.cpp",
               "RelativeDocumentMoniker": "sign_manager.cpp",
@@ -49,7 +49,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "sign_manager.h",
               "DocumentMoniker": "C:\\Users\\ppigu\\source\\repos\\ConsoleApplication2\\sign_manager.h",
               "RelativeDocumentMoniker": "sign_manager.h",
@@ -67,14 +67,14 @@
               "RelativeDocumentMoniker": "ConsoleApplication2.cpp",
               "ToolTip": "C:\\Users\\ppigu\\source\\repos\\ConsoleApplication2\\ConsoleApplication2.cpp",
               "RelativeToolTip": "ConsoleApplication2.cpp",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAAAJIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-09T17:10:42.034Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "sign.cpp",
               "DocumentMoniker": "C:\\Users\\ppigu\\source\\repos\\ConsoleApplication2\\sign.cpp",
               "RelativeDocumentMoniker": "sign.cpp",
@@ -86,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "sign.h",
               "DocumentMoniker": "C:\\Users\\ppigu\\source\\repos\\ConsoleApplication2\\sign.h",
               "RelativeDocumentMoniker": "sign.h",
@@ -98,7 +98,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "ConsoleApplication2.cpp",
               "DocumentMoniker": "C:\\Users\\ppigu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\ConsoleApplication2.cpp",
               "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\ConsoleApplication2.cpp",
@@ -106,7 +106,8 @@
               "RelativeToolTip": "..\\..\\..\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\ConsoleApplication2.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-12-08T20:16:01.172Z"
+              "WhenOpened": "2025-12-08T20:16:01.172Z",
+              "EditorCaption": ""
             }
           ]
         }
